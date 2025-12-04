@@ -1,0 +1,5 @@
+mysql-connector-python==9.0.0
+pandas==2.1.4
+reportlab==4.0.7
+fpdf2==2.7.6
+pyinstaller==6.1.0
